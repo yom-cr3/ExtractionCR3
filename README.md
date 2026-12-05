@@ -90,6 +90,10 @@ python -m PyInstaller --onefile --collect-all rawpy --collect-all numpy extract_
 
 La variante CLI produit `dist\extract_cr3_burst.exe`.
 
+ou créer un racourci windows  en adaptant le chemin vers votre dossier d'installation
+cible : D:\VSCODE\ExtractionCR3\.venv\Scripts\python.exe "D:\VSCODE\ExtractionCR3\cr3_burst_gui.py"
+dossier d'exécution : D:\VSCODE\ExtractionCR3
+
 ---
 
 # CR3 Burst Extraction
