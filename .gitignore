@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.CR3
+*.cr3
+*.CR2
+*.cr2
+*.exe
